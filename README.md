@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-allmi-hiab-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-allmi-hiab-mcp.html)
 
 # meok-allmi-hiab-mcp
 
@@ -16,7 +15,6 @@ Every brick-grab, pallet of blocks, kerbstone, or roof-tile stillage delivered i
 This MCP turns the whole stack into sub-second tool calls — including the **magic-button site-foreman SMS** that prevents the £200-£450 rejected-delivery loss every builders' merchant bleeds.
 
 **Wedge customers:** the TOP-6 UK builders' merchants — Travis Perkins, Jewson, MKM, Selco, Buildbase, Howdens — plus ~800-1,500 specialist hiab operators.
-
 
 ## Install
 
